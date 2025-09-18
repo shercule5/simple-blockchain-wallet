@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Editor junk
+.vscode/
+.idea/
+
+# Wallet artifacts (keep these local, don’t leak)
+*_private.pem
+*_public.pem
+*_address.txt
+*_wallet.zip
